@@ -44,7 +44,7 @@ export const timelineItems: TimelineItem[] = [
     type: "internship",
     title: "Development Experience",
     organization: "NetBots Pvt. Ltd",
-    period: "8 Months",
+    period: "2+ years",
     description:
       "Gained hands-on development experience building web applications with the MERN stack, RESTful APIs and Next.js.",
     icon: "Briefcase",
