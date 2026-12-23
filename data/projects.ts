@@ -20,7 +20,7 @@ export const projects: Project[] = [
     category: "EdTech & E-Learning Platform",
     description:
       "A complete online Quran education institution providing 1-on-1 personalized lessons, qualified male and female tutors, structured Islamic courses, student enrollment management, and interactive virtual classrooms.",
-    url: "https://shiaquranacedamy.vercel.app",
+    url: "https://shiaquran.vercel.app",
     image: "/images/projects/shiaquraninstitute.png",
     tags: ["React", "Next.js", "Node.js", "Tailwind CSS", "REST APIs", "Vercel"],
     featured: true,
