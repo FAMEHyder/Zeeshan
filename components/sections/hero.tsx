@@ -86,18 +86,24 @@ export function Hero() {
                 </Link>
               }
             />
-            <Button
-              variant="outline"
-              size="lg"
-              className="rounded-full hover:border-primary/50 hover:shadow-[0_0_20px_var(--glow-primary)] transition-all duration-300"
-              nativeButton={false}
-              render={
-                <a href={personalInfo.resumeUrl} download>
-                  Download Resume
-                  <Download className="h-4 w-4" />
-                </a>
-              }
-            />
+            {[
+              { href: personalInfo.resumeUrl, label: "Download Resume" },
+              { href: personalInfo.coverLetterUrl, label: "Download Cover Letter" },
+            ].map((doc) => (
+              <Button
+                key={doc.label}
+                variant="outline"
+                size="lg"
+                className="rounded-full hover:border-primary/50 hover:shadow-[0_0_20px_var(--glow-primary)] transition-all duration-300"
+                nativeButton={false}
+                render={
+                  <a href={doc.href} download>
+                    {doc.label}
+                    <Download className="h-4 w-4" />
+                  </a>
+                }
+              />
+            ))}
             <Button
               variant="ghost"
               size="lg"

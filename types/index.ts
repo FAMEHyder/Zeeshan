@@ -26,6 +26,7 @@ export interface PersonalInfo {
   avatar: string;
   logo?: string;
   resumeUrl: string;
+  coverLetterUrl: string;
   availableForWork: boolean;
 }
 

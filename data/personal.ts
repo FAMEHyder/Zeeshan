@@ -20,6 +20,7 @@ export const personalInfo: PersonalInfo = {
   avatar: "/images/profile-avatar.png",
   logo: "/images/logo.jpeg",
   resumeUrl: "/resume/Zeeshan-Haider-CV.pdf",
+  coverLetterUrl: "/resume/Zeeshan_Haider_Cover_Letter.docx",
   availableForWork: true,
 };
 
