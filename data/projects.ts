@@ -53,4 +53,30 @@ export const projects: Project[] = [
     status: "Live Dashboard",
     allowsIframe: true,
   },
+  {
+    id: "smindruk-shop",
+    title: "ShopHub — Multi-Vendor Marketplace & POS",
+    category: "Multi-Vendor E-Commerce & POS",
+    description:
+      "Amazon-style multi-vendor e-commerce marketplace where every registered store sells online and runs its own branded POS terminal. Includes product search, cart, wishlist, order tracking, shop onboarding, and a super admin panel.",
+    url: "https://smindruk-shop.vercel.app",
+    image: "/images/projects/smindruk-shop.png",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand", "Multi-Vendor POS", "E-Commerce"],
+    featured: true,
+    status: "Live Web App",
+    allowsIframe: true,
+  },
+  {
+    id: "iyef-frontend",
+    title: "IYEF — Iqra Youth Educational Foundation",
+    category: "EdTech & Community Portal",
+    description:
+      "Official digital platform for Iqra Youth Educational Foundation in Roundu, Skardu, empowering students across Gilgit-Baltistan with online Pre-Board exam registration, fee receipt verification, digital marksheets, and notice boards.",
+    url: "https://iyef-frontend.vercel.app",
+    image: "/images/projects/iyef-frontend.png",
+    tags: ["React", "Vite", "Material UI", "React Router", "Axios", "Vercel"],
+    featured: true,
+    status: "Live Production",
+    allowsIframe: true,
+  },
 ];
