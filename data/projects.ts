@@ -79,4 +79,17 @@ export const projects: Project[] = [
     status: "Live Production",
     allowsIframe: true,
   },
+  {
+    id: "Mashabrum Times |News Papaer side|",
+    title: "Mashabrum Times |NewsPaper Side|",
+    category: "EdTech & and News side",
+    description:
+      "Official digital platform for Mashabrum Times Newspaper in Skardu, empowering Facts across Gilgit-Baltistan with online newsPaper.",
+    url: "https://newspaper-frontend-six.vercel.app/",
+    image: "/images/projects/mashabrum.png",
+    tags: ["React", "Vite", "Material UI", "React Router", "Axios", "Vercel"],
+    featured: true,
+    status: "Live Production",
+    allowsIframe: true,
+  },
 ];
