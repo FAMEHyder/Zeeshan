@@ -2,6 +2,19 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "smindruk",
+    title: "Smindruk — Social Media Management",
+    category: "SaaS & Digital Marketing Suite",
+    description:
+      "Modern all-in-one social media publishing and management platform designed to schedule campaigns, manage multi-channel social presences, track audience growth, and simplify content workflows.",
+    url: "https://smindruk.vercel.app",
+    image: "/images/projects/smindruk.png",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel", "Social Media APIs", "Framer Motion"],
+    featured: true,
+    status: "Live Web App",
+    allowsIframe: true,
+  },
+  {
     id: "nephroscan-ai",
     title: "NephroScan AI — Deep Learning Framework",
     category: "Deep Learning & Healthcare AI",
@@ -26,19 +39,6 @@ export const projects: Project[] = [
     featured: true,
     status: "Live Production",
     allowsIframe: false,
-  },
-  {
-    id: "smindruk",
-    title: "Smindruk — Social Media Management",
-    category: "SaaS & Digital Marketing Suite",
-    description:
-      "Modern all-in-one social media publishing and management platform designed to schedule campaigns, manage multi-channel social presences, track audience growth, and simplify content workflows.",
-    url: "https://smindruk.vercel.app",
-    image: "/images/projects/smindruk.png",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel", "Social Media APIs", "Framer Motion"],
-    featured: true,
-    status: "Live Web App",
-    allowsIframe: true,
   },
   {
     id: "dashboard-smindruk",
