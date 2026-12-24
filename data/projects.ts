@@ -28,6 +28,19 @@ export const projects: Project[] = [
     allowsIframe: true,
   },
   {
+    id: "famehyder",
+    title: "Zeeshan Haider",
+    category: "Portfolio",
+    description:
+      "I'm a Computer Science student and full-stack developer who enjoys turning complex problems into clean, intuitive interfaces. I specialize in building fast, responsive and scalable web applications using the MERN stack and Next.js — with hands-on experience in RESTful APIs, database design and AI-driven solutions.",
+    url: "fame-hyder.vercel.app",
+    image: "/images/projects/portfolio.png",
+    tags: ["React", "Next.js", "Node.js", "Tailwind CSS", "REST APIs", "Vercel"],
+    featured: true,
+    status: "Live Production",
+    allowsIframe: false,
+  },
+  {
     id: "shiaquraninstitute",
     title: "Shia Quran Institute",
     category: "EdTech & E-Learning Platform",
